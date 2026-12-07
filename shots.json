@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-play.jpg", "query": "?shot=cover&seed=1" },
+  { "name": "2-title.jpg", "query": "?shot=title&seed=1" },
+  { "name": "3-combine-action.jpg", "query": "?shot=action&seed=1" },
+  { "name": "4-finale-complete.jpg", "query": "?shot=end&seed=1" }
+]
